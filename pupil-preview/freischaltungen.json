@@ -1,12 +1,17 @@
 {
   "_hilfe": "PUPIL Preview Freischaltungen - nur ueber admin.html bearbeiten. tenants: Schule -> Features (alle Versionen). personen: Schule -> SHA-256(schule:e-mail) -> Features (ab 0.2.0). gesperrt: Not-Aus. Testumgebungen haben immer alles.",
-  "stand": "2026-11-16",
+  "stand": "2026-12-10",
   "gesperrt": [],
   "weiterleitung": "",
   "tenants": {
     "saentis": [
       "design",
       "sus-uebersicht"
+    ],
+    "demo": [
+      "sus-uebersicht",
+      "personendossier-vorschau",
+      "spaltenkonfigurationen"
     ]
   },
   "personen": {
