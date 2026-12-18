@@ -14,10 +14,12 @@
       "spaltenkonfigurationen"
     ],
     "osalt": [
-      "sus-uebersicht"
+      "sus-uebersicht",
+      "personendossier-vorschau"
     ],
     "psalt": [
-      "sus-uebersicht"
+      "sus-uebersicht",
+      "personendossier-vorschau"
     ]
   },
   "personen": {
@@ -32,7 +34,8 @@
     },
     "psalt": {
       "949f4ec02d5a0be6e880b18bd7d70f3fe373aca517f55e31e3f739f49bf1d422": [
-        "sus-uebersicht"
+        "sus-uebersicht",
+        "personendossier-vorschau"
       ],
       "730fcb3540776205ca72a71011ec221542c8ee0f9316adf88f9410ec7a1d9dd6": [
         "sus-uebersicht"
@@ -40,7 +43,8 @@
     },
     "osalt": {
       "e21358817b92788f746160d8e093f6cb34e4a12649794b9d3a9486b1e743d362": [
-        "sus-uebersicht"
+        "sus-uebersicht",
+        "personendossier-vorschau"
       ]
     }
   }
