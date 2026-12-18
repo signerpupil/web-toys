@@ -1,7 +1,7 @@
 {
  "v": 1,
  "hinweis": "PUPIL Preview Personenliste, verschluesselt (AES-GCM, PBKDF2-SHA256 310000). Bearbeiten nur ueber admin.html.",
- "salt": "9KQFXu1tzLaGIi/01yKo8w==",
- "iv": "pKfJFu88QcsoCCFS",
- "daten": "1yz1JbACX5sH2Y2agcyrRV2X8FCbIe0SoxgmbSv4DqYlkheQqC4AU8zyhxfC/TiCokqXlGDeC5qGblIfFb5S+xgUoUNPXzcwViFV5mKgmYXsD53Us/5ae4H/j4ne2El8rY/f3P0jdIQBf4LbkJ4N5FeeQ2FwPCsANlmlYMHLPZ/Gby2fGUmUqyz6xg=="
+ "salt": "9CIRYX7OlMfGiR28AIKlkQ==",
+ "iv": "BCVojH50oVtEbgtc",
+ "daten": "2b6U0B1QKcBxnQwIg+cyVsqCJhapEY9ZzI8Ny6NPHG1fvnQn2oB89ExJYdgJ0L5jXGaz5gGI3T9PxQMzWeBPddD/mi59mu3ffpEioZKZXdP9u9oAmPOGNpYdmVjn4R2NO1Ke2nHFirBrhqmzDtW7N9SPDf5MoPAPTO7UimbcJwd/X4zWZMOthvC44ixLsdTBQ41C0nFsMGRyzQ5pDsV+lqSG/sewmgaUkX5WYsF7QQMVdTb2mqf8atw7BmoWjEz+w6LDsq2fPEd9oDvhkmzsfinCW+4Mm1BdsMxL/2bxXiJzm6VBVvgXQXU="
 }
