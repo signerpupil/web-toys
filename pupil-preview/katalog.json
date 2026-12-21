@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.4",
   "features": [
     {
       "id": "design",
@@ -25,6 +25,11 @@
       "id": "spaltenkonfigurationen",
       "name": "Spaltenkonfigurationen",
       "desc": "Spalten in den Listen Schulen, Klassen, Fächer und Massenmutation selbst wählen. Ändert keine Daten."
+    },
+    {
+      "id": "foerderziele-in-bericht",
+      "name": "Förderziele in den Bericht kopieren",
+      "desc": "Im Förderplaner mehrere Förderziele ankreuzen und mit einem Klick als Lernbeurteilungen in einen Bericht übernehmen. Es wird erst nach einer Vorschau und einer zweiten Bestätigung etwas angelegt."
     }
   ]
 }
