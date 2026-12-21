@@ -1,7 +1,7 @@
 {
  "v": 1,
  "hinweis": "PUPIL Preview Personenliste, verschluesselt (AES-GCM, PBKDF2-SHA256 310000). Bearbeiten nur ueber admin.html.",
- "salt": "SMUM5YJwGCJoQXBwIjbUfA==",
- "iv": "6zSV+viFNaSbSDED",
- "daten": "8XyISfKRDvLRs7NA+8KZ4EdP8JhB1HCgg6UBA+j7JaZv00OePj0Cbupq8diZlNhJQZWXmTgILWB/a1AGft+P8s9DChO48h+/7ZA6hrhqwYW+10caAfCDQlagyVuKmHITvuEfgdyVKBxQML3RMicjqcQwP2xixW1wh9fO/U/FbKcNnh6loZfR7suSIpWBg1IIGDFRutDcwiAt8fxpxlFk/W61g+9JLgIJnjJL4ArYojI9R4VAOJyrualKAYVRhOVx9DmOBvy4NzMwCymV4ekt3szH7qLNly6uNeG8ENpL2dBYoQMzxsyUFF31jO58BRukv2l+bhilK8LWUrgDPFUSBBWPFGNyU+57iypD6j0qam0PAsu0StjfUMk7ZDqtTXxJXkX366ghkNH1712ir53ozgj+1b+ibkx9G404GQa9nFjqCoeMghQ03w7Igndjld8="
+ "salt": "z/UwfCHq5ilBr88knd1duA==",
+ "iv": "LgSGa/h/2bPEEVEL",
+ "daten": "ShXyfuQKQ75btWqGlo9ZhXxJ8KhEauQY4HGaLpKzSMYh+L0Go+K8VbkiFi4Jr2MI4+x5Z9226XlFTZPaoPTJFS0JNZDfBK/irE2D3E9Kkb3RDi2DbbOsvdur9GVgbjfNJbWKqtwhkrKJJzf8KI0hKl21Oj/iJhkEm++W1sHfRY1iPg7REBCK76LmDK23gSVy9e1h0XYS7RU6jqiR6JMWh6sRmMbv00Cx0wtqqJUITBYnhUsAdQR3oCb78pYze0Q2f+yF2DkIWtw5+HVCSsBqCzb8J8haYS5jK+C15QP4hWPg595GaONtRkqhGHeHyVN6lsBLzDGdnlUdxTspDy/rlqKuf/TIN7E4HwdBAl4+AoP5UfK7tRqnIk4I3QLEVQzkSbrldQnponKyRHQ9k0Ft0mJfpVVtbWVeBj29ALReNS8KyOlGUUlfuLTXWuepsnVnQwCgDRfUAy447202hhQzBXXLdzc/euA7ODWIwh6s3AZoNHyjoAz2OxxcLqq9z6WTuKcMLAtxLQsmKqGZkA=="
 }
